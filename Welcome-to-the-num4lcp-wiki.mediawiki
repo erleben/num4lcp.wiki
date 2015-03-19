@@ -72,4 +72,4 @@ Please use this reference when citing this project
       note = 	 {Open source project for numerical methods for linear complementarity problems in physics-based animation}
     }}}}
 
-Documentation can be found in these [http://iphys.wordpress.com/2013/05/19/numerical-methods-for-linear-complementarity-problems-in-physics-based-animation/ | SIGGRAPH course notes] or form our [https://iphys.wordpress.com/2015/01/10/numerical-methods-for-linear-complementarity-problems/ | book ]
+Documentation can be found in these [http://iphys.wordpress.com/2013/05/19/numerical-methods-for-linear-complementarity-problems-in-physics-based-animation/ SIGGRAPH course notes] or form our [https://iphys.wordpress.com/2015/01/10/numerical-methods-for-linear-complementarity-problems/ book ]
